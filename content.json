@@ -16,7 +16,8 @@
       "opensrc": "Open-source edition",
       "footer_made": "Made by <a href=\"https://sagan.dev\">Michal Sagan</a> · <a href=\"https://sagan.dev\">sagan.dev</a>",
       "footer_disc": "Standup is an independent app and is not affiliated with, endorsed by or sponsored by IKEA or Linak. Product names are used only to describe compatibility.",
-      "meta_home": "Standup - Desk Remote Control: a native macOS menu bar app for Bluetooth sit/stand desks. Raises your desk before online meetings.",
+      "title_home": "IKEA IDÅSEN Desk App for Mac – Standup (Free)",
+      "meta_home": "Free Mac menu bar app for the IKEA IDÅSEN standing desk (LINAK Bluetooth controller): Stand and Sit presets, and the desk rises before your online meetings.",
       "meta_privacy": "Privacy policy of Standup - Desk Remote Control. The app collects no personal data.",
       "meta_support": "Support and FAQ for Standup - Desk Remote Control: pairing, calendar access, meetings, AppleScript."
     },
@@ -36,7 +37,8 @@
       "opensrc": "Wersja open source",
       "footer_made": "Stworzone przez <a href=\"https://sagan.dev\">Michała Sagana</a> · <a href=\"https://sagan.dev\">sagan.dev</a>",
       "footer_disc": "Standup jest niezależną aplikacją i nie jest powiązany z firmami IKEA ani Linak, ani przez nie wspierany czy sponsorowany. Nazwy produktów służą wyłącznie do opisu zgodności.",
-      "meta_home": "Standup - Desk Remote Control: natywna aplikacja macOS w pasku menu do biurek z regulacją wysokości na Bluetooth. Podnosi biurko przed spotkaniami online.",
+      "title_home": "Aplikacja do biurka IKEA IDÅSEN na Maca – Standup",
+      "meta_home": "Darmowa aplikacja na Maca do biurka IKEA IDÅSEN (sterownik LINAK, Bluetooth): presety Stand i Sit w pasku menu, biurko wstaje przed spotkaniami online.",
       "meta_privacy": "Polityka prywatności aplikacji Standup - Desk Remote Control. Aplikacja nie zbiera żadnych danych osobowych.",
       "meta_support": "Wsparcie i FAQ aplikacji Standup - Desk Remote Control: parowanie, dostęp do kalendarza, spotkania, AppleScript."
     },
@@ -2351,7 +2353,7 @@
     "en": [
       "Requirements",
       [
-        "macOS 12 or newer",
+        "macOS 13 or newer",
         "A Bluetooth sit/stand desk with a Linak controller, such as the IKEA IDÅSEN",
         "Bluetooth access (to talk to the desk); Calendar access only if you use the meeting features"
       ],
@@ -2360,7 +2362,7 @@
     "pl": [
       "Wymagania",
       [
-        "macOS 12 lub nowszy",
+        "macOS 13 lub nowszy",
         "Biurko z regulacją wysokości na Bluetooth z kontrolerem Linak, np. IKEA IDÅSEN",
         "Dostęp do Bluetooth (do rozmowy z biurkiem); dostęp do Kalendarza tylko jeśli używasz funkcji spotkań"
       ],
@@ -2369,7 +2371,7 @@
     "ar": [
       "المتطلبات",
       [
-        "macOS 12 أو أحدث",
+        "macOS 13 أو أحدث",
         "مكتب وقوف وجلوس يعمل بالبلوتوث ومزوّد بوحدة تحكم Linak، مثل IKEA IDÅSEN",
         "صلاحية الوصول إلى البلوتوث (للتواصل مع المكتب)؛ وصلاحية التقويم فقط إذا استخدمت ميزات الاجتماعات"
       ],
@@ -2378,7 +2380,7 @@
     "he": [
       "דרישות",
       [
-        "macOS 12 או גרסה חדשה יותר",
+        "macOS 13 או גרסה חדשה יותר",
         "שולחן עמידה/ישיבה עם Bluetooth ובקר Linak, כגון IKEA IDÅSEN",
         "גישה ל-Bluetooth (לתקשורת עם השולחן); גישה ליומן רק אם אתה משתמש בתכונות הפגישות"
       ],
@@ -2387,7 +2389,7 @@
     "hi": [
       "ज़रूरी शर्तें",
       [
-        "macOS 12 या उसके बाद का वर्शन",
+        "macOS 13 या उसके बाद का वर्शन",
         "Linak कंट्रोलर वाला ब्लूटूथ सिट/स्टैंड डेस्क, जैसे IKEA IDÅSEN",
         "ब्लूटूथ एक्सेस (डेस्क से बात करने के लिए); कैलेंडर एक्सेस सिर्फ तब, जब आप मीटिंग फ़ीचर्स इस्तेमाल करते हैं"
       ],
@@ -2396,7 +2398,7 @@
     "th": [
       "ข้อกำหนดของระบบ",
       [
-        "macOS 12 หรือใหม่กว่า",
+        "macOS 13 หรือใหม่กว่า",
         "โต๊ะปรับระดับนั่ง-ยืนที่เชื่อมต่อผ่าน Bluetooth และใช้คอนโทรลเลอร์ Linak เช่น IKEA IDÅSEN",
         "สิทธิ์เข้าถึง Bluetooth (เพื่อสื่อสารกับโต๊ะ) และสิทธิ์เข้าถึงปฏิทินเฉพาะเมื่อใช้ฟีเจอร์เกี่ยวกับการประชุม"
       ],
@@ -2405,7 +2407,7 @@
     "vi": [
       "Yêu cầu",
       [
-        "macOS 12 hoặc mới hơn",
+        "macOS 13 hoặc mới hơn",
         "Bàn nâng hạ Bluetooth có bộ điều khiển Linak, chẳng hạn như IKEA IDÅSEN",
         "Quyền truy cập Bluetooth (để giao tiếp với bàn); quyền truy cập Lịch chỉ cần khi bạn sử dụng các tính năng liên quan đến cuộc họp"
       ],
@@ -2414,7 +2416,7 @@
     "ca": [
       "Requisits",
       [
-        "macOS 12 o posterior",
+        "macOS 13 o posterior",
         "Un escriptori regulable en alçada amb Bluetooth i un controlador Linak, com l'IKEA IDÅSEN",
         "Accés a Bluetooth (per comunicar-se amb l'escriptori); accés al Calendari només si utilitzes les funcions de reunions"
       ],
@@ -2423,7 +2425,7 @@
     "cs": [
       "Požadavky",
       [
-        "macOS 12 nebo novější",
+        "macOS 13 nebo novější",
         "Výškově nastavitelný stůl s Bluetooth a řídicí jednotkou Linak, například IKEA IDÅSEN",
         "Přístup k Bluetooth (ke komunikaci se stolem); přístup ke kalendáři pouze pokud používáte funkce pro schůzky"
       ],
@@ -2432,7 +2434,7 @@
     "da": [
       "Krav",
       [
-        "macOS 12 eller nyere",
+        "macOS 13 eller nyere",
         "Et Bluetooth hæve-/sænkebord med en Linak-controller, f.eks. IKEA IDÅSEN",
         "Bluetooth-adgang (for at tale med bordet); kalenderadgang kun hvis du bruger mødefunktionerne"
       ],
@@ -2441,7 +2443,7 @@
     "el": [
       "Απαιτήσεις",
       [
-        "macOS 12 ή νεότερο",
+        "macOS 13 ή νεότερο",
         "Γραφείο με ρυθμιζόμενο ύψος μέσω Bluetooth με ελεγκτή Linak, όπως το IKEA IDÅSEN",
         "Πρόσβαση Bluetooth (για επικοινωνία με το γραφείο); πρόσβαση στο Ημερολόγιο μόνο αν χρησιμοποιείς τις λειτουργίες συναντήσεων"
       ],
@@ -2450,7 +2452,7 @@
     "fi": [
       "Vaatimukset",
       [
-        "macOS 12 tai uudempi",
+        "macOS 13 tai uudempi",
         "Bluetooth-yhteydellä toimiva istu/seiso-pöytä, jossa on Linak-ohjain, kuten IKEA IDÅSEN",
         "Bluetooth-käyttöoikeus (yhteydenpitoon pöydän kanssa); kalenterikäyttöoikeus vain, jos käytät kokousominaisuuksia"
       ],
@@ -2459,7 +2461,7 @@
     "es": [
       "Requisitos",
       [
-        "macOS 12 o posterior",
+        "macOS 13 o posterior",
         "Un escritorio elevable con Bluetooth y controlador Linak, como el IKEA IDÅSEN",
         "Acceso a Bluetooth (para hablar con el escritorio); acceso al Calendario solo si usas las funciones de reuniones"
       ],
@@ -2468,7 +2470,7 @@
     "es-MX": [
       "Requisitos",
       [
-        "macOS 12 o posterior",
+        "macOS 13 o posterior",
         "Un escritorio ajustable en altura con Bluetooth y controlador Linak, como el IKEA IDÅSEN",
         "Acceso a Bluetooth (para comunicarse con el escritorio); acceso al Calendario solo si usas las funciones de reuniones"
       ],
@@ -2477,7 +2479,7 @@
     "fr": [
       "Configuration requise",
       [
-        "macOS 12 ou version ultérieure",
+        "macOS 13 ou version ultérieure",
         "Un bureau assis-debout Bluetooth avec un contrôleur Linak, comme l'IKEA IDÅSEN",
         "Accès Bluetooth (pour communiquer avec le bureau) ; accès au Calendrier uniquement si vous utilisez les fonctions de réunion"
       ],
@@ -2486,7 +2488,7 @@
     "fr-CA": [
       "Configuration requise",
       [
-        "macOS 12 ou une version plus récente",
+        "macOS 13 ou une version plus récente",
         "Un bureau assis-debout Bluetooth avec un contrôleur Linak, comme l'IKEA IDÅSEN",
         "Accès Bluetooth (pour communiquer avec le bureau); accès au Calendrier seulement si vous utilisez les fonctions de réunion"
       ],
@@ -2495,7 +2497,7 @@
     "it": [
       "Requisiti",
       [
-        "macOS 12 o versioni successive",
+        "macOS 13 o versioni successive",
         "Una scrivania sit-stand Bluetooth con controller Linak, come la IKEA IDÅSEN",
         "Accesso Bluetooth (per comunicare con la scrivania); accesso al Calendario solo se usi le funzioni per le riunioni"
       ],
@@ -2504,7 +2506,7 @@
     "de": [
       "Voraussetzungen",
       [
-        "macOS 12 oder neuer",
+        "macOS 13 oder neuer",
         "Ein Bluetooth-Steh-Sitz-Schreibtisch mit Linak-Steuerung, zum Beispiel der IKEA IDÅSEN",
         "Bluetooth-Zugriff (um mit dem Schreibtisch zu kommunizieren); Kalenderzugriff nur, wenn Sie die Besprechungsfunktionen nutzen"
       ],
@@ -2513,7 +2515,7 @@
     "nl": [
       "Vereisten",
       [
-        "macOS 12 of nieuwer",
+        "macOS 13 of nieuwer",
         "Een zit-statafel met Bluetooth en een Linak-besturing, zoals de IKEA IDÅSEN",
         "Bluetooth-toegang (om met de tafel te communiceren); agendatoegang alleen als je de vergaderfuncties gebruikt"
       ],
@@ -2522,7 +2524,7 @@
     "nb": [
       "Krav",
       [
-        "macOS 12 eller nyere",
+        "macOS 13 eller nyere",
         "Et Bluetooth-basert sitte-/ståskrivebord med en Linak-styreenhet, for eksempel IKEA IDÅSEN",
         "Bluetooth-tilgang (for å kommunisere med skrivebordet); kalendertilgang bare hvis du bruker møtefunksjonene"
       ],
@@ -2531,7 +2533,7 @@
     "sv": [
       "Krav",
       [
-        "macOS 12 eller senare",
+        "macOS 13 eller senare",
         "Ett Bluetooth-anslutet sitt/stå-skrivbord med en Linak-styrenhet, till exempel IKEA IDÅSEN",
         "Bluetooth-åtkomst (för att kommunicera med skrivbordet); kalenderåtkomst endast om du använder mötesfunktionerna"
       ],
@@ -2540,7 +2542,7 @@
     "hr": [
       "Zahtjevi",
       [
-        "macOS 12 ili noviji",
+        "macOS 13 ili noviji",
         "Bluetooth stol za sjedenje/stajanje s Linak upravljačem, primjerice IKEA IDÅSEN",
         "Pristup Bluetoothu (za komunikaciju sa stolom); pristup kalendaru samo ako koristite značajke sastanaka"
       ],
@@ -2549,7 +2551,7 @@
     "hu": [
       "Követelmények",
       [
-        "macOS 12 vagy újabb",
+        "macOS 13 vagy újabb",
         "Bluetooth-os, állítható magasságú asztal Linak vezérlővel, például az IKEA IDÅSEN",
         "Bluetooth-hozzáférés (az asztallal való kommunikációhoz); Naptár-hozzáférés csak akkor, ha használod a megbeszélés-funkciókat"
       ],
@@ -2558,7 +2560,7 @@
     "id": [
       "Persyaratan",
       [
-        "macOS 12 atau lebih baru",
+        "macOS 13 atau lebih baru",
         "Meja berdiri/duduk Bluetooth dengan pengontrol Linak, seperti IKEA IDÅSEN",
         "Akses Bluetooth (untuk berkomunikasi dengan meja); akses Kalender hanya jika Anda menggunakan fitur rapat"
       ],
@@ -2567,7 +2569,7 @@
     "ms": [
       "Keperluan",
       [
-        "macOS 12 atau lebih baharu",
+        "macOS 13 atau lebih baharu",
         "Meja berdiri/duduk Bluetooth dengan pengawal Linak, seperti IKEA IDÅSEN",
         "Akses Bluetooth (untuk berhubung dengan meja); akses Kalendar hanya jika anda menggunakan ciri mesyuarat"
       ],
@@ -2576,7 +2578,7 @@
     "ro": [
       "Cerințe",
       [
-        "macOS 12 sau o versiune mai nouă",
+        "macOS 13 sau o versiune mai nouă",
         "Un birou reglabil pe Bluetooth cu controler Linak, cum este IKEA IDÅSEN",
         "Acces Bluetooth (pentru a comunica cu biroul); acces la Calendar doar dacă folosești funcțiile pentru întâlniri"
       ],
@@ -2585,7 +2587,7 @@
     "sk": [
       "Požiadavky",
       [
-        "macOS 12 alebo novší",
+        "macOS 13 alebo novší",
         "Stôl s nastaviteľnou výškou cez Bluetooth s ovládačom Linak, napríklad IKEA IDÅSEN",
         "Prístup k Bluetooth (na komunikáciu so stolom); prístup k Kalendáru len ak používate funkcie pre schôdze"
       ],
@@ -2594,7 +2596,7 @@
     "pt-BR": [
       "Requisitos",
       [
-        "macOS 12 ou mais recente",
+        "macOS 13 ou mais recente",
         "Uma mesa de altura ajustável com Bluetooth e controlador Linak, como a IKEA IDÅSEN",
         "Acesso ao Bluetooth (para se comunicar com a mesa); acesso ao Calendário apenas se você usar os recursos de reuniões"
       ],
@@ -2603,7 +2605,7 @@
     "pt-PT": [
       "Requisitos",
       [
-        "macOS 12 ou posterior",
+        "macOS 13 ou posterior",
         "Uma mesa de altura regulável com Bluetooth e controlador Linak, como a IKEA IDÅSEN",
         "Acesso ao Bluetooth (para comunicar com a mesa); acesso ao Calendário apenas se utilizar as funcionalidades de reuniões"
       ],
@@ -2612,7 +2614,7 @@
     "ru": [
       "Системные требования",
       [
-        "macOS 12 или новее",
+        "macOS 13 или новее",
         "Стол с регулировкой высоты по Bluetooth и контроллером Linak, например IKEA IDÅSEN",
         "Доступ к Bluetooth (для связи со столом); доступ к Календарю — только если вы используете функции встреч"
       ],
@@ -2621,7 +2623,7 @@
     "uk": [
       "Вимоги",
       [
-        "macOS 12 або новіша",
+        "macOS 13 або новіша",
         "Стіл із регулюванням висоти через Bluetooth і контролером Linak, наприклад IKEA IDÅSEN",
         "Доступ до Bluetooth (для зв'язку зі столом); доступ до Календаря — лише якщо ви використовуєте функції зустрічей"
       ],
@@ -2630,7 +2632,7 @@
     "tr": [
       "Gereksinimler",
       [
-        "macOS 12 veya daha yenisi",
+        "macOS 13 veya daha yenisi",
         "Linak kontrolörlü Bluetooth'lu, oturarak/ayakta kullanılabilen bir masa, örneğin IKEA IDÅSEN",
         "Bluetooth erişimi (masayla iletişim kurmak için); toplantı özelliklerini kullanıyorsanız Takvim erişimi"
       ],
@@ -2639,7 +2641,7 @@
     "ja": [
       "必要条件",
       [
-        "macOS 12以降",
+        "macOS 13以降",
         "Linakコントローラーを搭載したBluetooth対応の昇降デスク(例:IKEA IDÅSEN)",
         "Bluetoothへのアクセス(デスクと通信するため)。カレンダーへのアクセスは会議機能を使う場合のみ必要です"
       ],
@@ -2648,7 +2650,7 @@
     "ko": [
       "요구 사항",
       [
-        "macOS 12 이상",
+        "macOS 13 이상",
         "Linak 컨트롤러가 장착된 블루투스 높이 조절 책상(예: IKEA IDÅSEN)",
         "블루투스 접근 권한(책상과 통신하기 위해 필요). 캘린더 접근 권한은 회의 기능을 사용할 때만 필요합니다"
       ],
@@ -2657,7 +2659,7 @@
     "zh-Hans": [
       "系统要求",
       [
-        "macOS 12 或更高版本",
+        "macOS 13 或更高版本",
         "配备 Linak 控制器的蓝牙升降桌,例如 IKEA IDÅSEN",
         "蓝牙访问权限(用于与桌子通信);仅在使用会议功能时才需要日历访问权限"
       ],
@@ -2666,7 +2668,7 @@
     "zh-Hant": [
       "系統需求",
       [
-        "macOS 12 或更新版本",
+        "macOS 13 或更新版本",
         "配備 Linak 控制器的藍牙升降桌,例如 IKEA IDÅSEN",
         "藍牙存取權限(用於與桌子通訊);僅在使用會議功能時才需要行事曆存取權限"
       ],
