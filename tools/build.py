@@ -8,6 +8,7 @@ GITHUB = "https://github.com/sagan-dev/Standup"
 APPSTORE = "https://apps.apple.com/app/id6817507284"
 MAIL = "michal@sagan.dev"
 ASSET_V = "3"
+APP_VERSION = "1.2.0"
 
 with open(os.path.join(ROOT, "content.json"), encoding="utf-8") as f:
     CONTENT = json.load(f)
@@ -50,7 +51,7 @@ def lang_switcher(lang, path):
     </div>
   </details>"""
 
-def layout(lang, path, title, desc, body, page_class=""):
+def layout(lang, path, title, desc, body, page_class="", head_extra=""):
     t = T[lang]
     canon = BASE + url(lang, path)
     nav = t["nav"]
@@ -70,12 +71,14 @@ def layout(lang, path, title, desc, body, page_class=""):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/assets/icon.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}/assets/popover.png">
+<meta property="og:image:width" content="920">
+<meta property="og:image:height" content="634">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1f6bff">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v={ASSET_V}">
+<link rel="stylesheet" href="/style.css?v={ASSET_V}">{head_extra}
 </head>
 <body class="{page_class}">
 <header class="site"><div class="wrap">
@@ -100,6 +103,28 @@ def layout(lang, path, title, desc, body, page_class=""):
 """
 
 # ------------------------------------------------------------------ landing
+
+def app_json_ld(lang):
+    """schema.org SoftwareApplication for the landing page, so search results can show it as a free Mac app"""
+    data = {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Standup: Desk Remote Control",
+        "alternateName": "Standup",
+        "description": T[lang]["meta_home"],
+        "operatingSystem": "macOS 13.0 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": APP_VERSION,
+        "inLanguage": lang,
+        "url": BASE + url(lang, "/"),
+        "downloadUrl": APPSTORE,
+        "image": BASE + "/assets/icon.png",
+        "screenshot": BASE + "/assets/popover.png",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": APPSTORE},
+        "author": {"@type": "Person", "name": "Michal Sagan", "url": "https://sagan.dev"},
+    }
+    text = json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return f'\n<script type="application/ld+json">\n{text}\n</script>'
 
 def landing(lang):
     t = T[lang]; h = HOME[lang]
@@ -133,7 +158,7 @@ def landing(lang):
   </div>
 </section>
 </div>"""
-    return layout(lang, "/", t["name"] + " — macOS", t["meta_home"], body)
+    return layout(lang, "/", t.get("title_home", t["name"] + " — macOS"), t["meta_home"], body, head_extra=app_json_ld(lang))
 
 # ------------------------------------------------------------------ privacy / support
 
